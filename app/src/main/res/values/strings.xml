@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">動態島 Dynamic Island</string>
+    <string name="accessibility_service_label">動態島懸浮膠囊服務</string>
+    <string name="accessibility_service_description">用來在螢幕頂端（含挖孔與狀態列上方）繪製靈動島膠囊、即時動態與隱私指示燈。</string>
+    <string name="notification_listener_label">動態島即時動態監聽</string>
+</resources>
