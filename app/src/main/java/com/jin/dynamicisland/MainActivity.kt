@@ -175,12 +175,8 @@ class MainActivity : AppCompatActivity() {
         } else true
 
         binding.tvPermStatus.text = buildString {
-            append(if (accOk) "✅ 無障礙懸浮服務：已啟用
-" else "❌ 無障礙懸浮服務：未啟用
-")
-            append(if (notifOk) "✅ 通知存取權限：已啟用
-" else "❌ 通知存取權限：未啟用
-")
+            appendLine(if (accOk) "✅ 無障礙懸浮服務：已啟用" else "❌ 無障礙懸浮服務：未啟用")
+            appendLine(if (notifOk) "✅ 通知存取權限：已啟用" else "❌ 通知存取權限：未啟用")
             append(if (btOk) "✅ 附近藍牙裝置權限：已啟用" else "⚠️ 附近藍牙裝置權限：未啟用")
         }
     }
